@@ -1,0 +1,68 @@
+[2026-03-31 10:08:01] INFO | Found 5 DOCX/PDF files in docs
+[2026-03-31 10:08:01] INFO | Extracting titles for 5 files...
+[2026-03-31 10:08:01] WARNING | Title truncated from 149 to 90 chars for BIZ 204.docx
+[2026-03-31 10:08:01] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 10:08:01] WARNING | Title truncated from 163 to 90 chars for BIZ.docx
+[2026-03-31 10:08:01] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 10:08:01] WARNING | Title truncated from 98 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 10:08:01] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed A+ Success Gu
+[2026-03-31 10:08:01] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured A+ Success Guaranteed
+[2026-03-31 10:08:01] WARNING | Title truncated from 107 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 10:08:01] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed A+ S
+[2026-03-31 10:08:01] INFO | Deleted cached undetected_chromedriver at C:\Users\user\AppData\Roaming\undetected_chromedriver\undetected_chromedriver.exe
+[2026-03-31 10:08:17] INFO | Chrome WebDriver started. Waiting 5s for full initialization...
+[2026-03-31 10:08:22] INFO | Checking login status on current page...
+[2026-03-31 10:08:22] INFO | is_logged_in() returned: False
+[2026-03-31 10:08:22] INFO | Starting login flow...
+[2026-03-31 10:08:26] INFO | Waiting 5 seconds for login page to fully render...
+[2026-03-31 10:08:31] INFO | Taking screenshot of login page...
+[2026-03-31 10:08:34] INFO | Screenshot saved: logs/login_page_loaded_20260331_100831.png
+[2026-03-31 10:08:34] INFO | Found Cookie consent module in page source. Looking for Accept button...
+[2026-03-31 10:08:37] INFO | No cookie banner appeared.
+[2026-03-31 10:08:39] INFO | Filled credentials -> Email: firstsophia742@gmail.com, Password: ***********
+[2026-03-31 10:08:39] INFO | Login form submitted. Taking screenshot...
+[2026-03-31 10:08:40] INFO | Screenshot saved: logs/login_submitted_20260331_100839.png
+[2026-03-31 10:08:40] INFO | Monitoring URL changes for up to 15 seconds...
+[2026-03-31 10:08:43] INFO | Post-submit [3s] Current URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 10:08:46] INFO | Post-submit [6s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 10:08:49] INFO | Post-submit [9s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 10:08:52] INFO | Post-submit [12s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 10:08:55] INFO | Post-submit [15s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 10:08:55] INFO | Login successful.
+[2026-03-31 10:08:55] INFO | 
+═══ PROCESSING BATCH 1/1 ═══
+[2026-03-31 10:08:55] INFO | Navigating to https://www.docsity.com/en/documents/upload/
+[2026-03-31 10:09:00] INFO | Uploading 5 files...
+[2026-03-31 10:09:01] INFO | Files injected into input. Waiting for processing...
+[2026-03-31 10:10:31] WARNING | Warning: Did not clearly detect all 5 accordion forms within 90s, continuing anyway... Message: 
+
+[2026-03-31 10:10:36] INFO | Processing File 1/5: BIZ 204.docx
+[2026-03-31 10:10:36] INFO | --- Filling Accordion for BIZ 204.docx -> Title [BIZ-204 Business Organizations & Corpora...]
+[2026-03-31 10:10:39] INFO | Filling Step 1
+[2026-03-31 10:10:39] WARNING | Could not set academic year: No visible element matched //button[@id='year-toggle-button'] | //div[contains(., 'Academic Year')]/following-sibling::div//button
+[2026-03-31 10:10:41] INFO | Filling Step 2
+[2026-03-31 10:10:41] WARNING | Failed to set Subject: No visible element matched //input[contains(@id, 'downshift')] | //input[@type='text']
+[2026-03-31 10:10:41] WARNING | Failed to set Document Type: No visible element matched //button[@id='type-toggle-button'] | //label[contains(., 'What type of document')]/following-sibling::div//button
+[2026-03-31 10:10:41] WARNING | Failed to select Typology Radio: No visible element matched //span[text()='Exams']/preceding-sibling::input | //label[contains(text(), 'Exams')]
+[2026-03-31 10:10:44] INFO | Filling Step 3
+[2026-03-31 10:10:44] WARNING | Failed to set Title/Description: No visible element matched //input[@name='title'] | //label[contains(., 'title')]/following-sibling::div//input | //input[@type='text']
+[2026-03-31 10:10:44] CRITICAL | Fatal run error: Failed to click Upload on Step 3: No visible element matched //button[.//span[text()='Upload'] or text()='Upload'] | //button[contains(@class, 'upload')] | //button[@type='submit']
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\form_filler.py", line 128, in fill_form
+    upload_btn = get_visible("//button[.//span[text()='Upload'] or text()='Upload'] | //button[contains(@class, 'upload')] | //button[@type='submit']")
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\form_filler.py", line 21, in get_visible
+    raise Exception(f"No visible element matched {xpath}")
+Exception: No visible element matched //button[.//span[text()='Upload'] or text()='Upload'] | //button[contains(@class, 'upload')] | //button[@type='submit']
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\main.py", line 125, in run
+    fill_form(driver, extracted_title, file_index, file_path)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\utils.py", line 97, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\form_filler.py", line 135, in fill_form
+    raise Exception(f"Failed to click Upload on Step 3: {e}")
+Exception: Failed to click Upload on Step 3: No visible element matched //button[.//span[text()='Upload'] or text()='Upload'] | //button[contains(@class, 'upload')] | //button[@type='submit']
+[2026-03-31 10:10:45] INFO | WebDriver closed.

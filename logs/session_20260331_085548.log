@@ -1,0 +1,45 @@
+[2026-03-31 08:55:49] INFO | Found 5 DOCX/PDF files in docs
+[2026-03-31 08:55:49] INFO | Extracting titles for 5 files...
+[2026-03-31 08:55:49] WARNING | Title truncated from 149 to 90 chars for BIZ 204.docx
+[2026-03-31 08:55:49] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 08:55:49] WARNING | Title truncated from 163 to 90 chars for BIZ.docx
+[2026-03-31 08:55:49] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 08:55:49] WARNING | Title truncated from 98 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 08:55:49] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed A+ Success Gu
+[2026-03-31 08:55:49] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured A+ Success Guaranteed
+[2026-03-31 08:55:49] WARNING | Title truncated from 107 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 08:55:49] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed A+ S
+[2026-03-31 08:55:49] INFO | Deleted cached undetected_chromedriver at C:\Users\user\AppData\Roaming\undetected_chromedriver\undetected_chromedriver.exe
+[2026-03-31 08:56:09] INFO | Chrome WebDriver started. Waiting 5s for full initialization...
+[2026-03-31 08:56:14] INFO | Checking login status on current page...
+[2026-03-31 08:56:14] INFO | is_logged_in() returned: False
+[2026-03-31 08:56:14] INFO | Starting login flow...
+[2026-03-31 08:56:18] INFO | Waiting 5 seconds for login page to fully render...
+[2026-03-31 08:56:23] INFO | Taking screenshot of login page...
+[2026-03-31 08:56:23] INFO | Screenshot saved: logs/login_page_loaded_20260331_085623.png
+[2026-03-31 08:56:23] WARNING | Cloudflare challenge detected! Waiting 15s to pass automatically...
+[2026-03-31 08:56:38] INFO | Screenshot saved: logs/after_cloudflare_wait_20260331_085638.png
+[2026-03-31 08:56:38] INFO | Found Cookie consent module in page source. Looking for Accept button...
+[2026-03-31 08:56:56] INFO | Filled credentials -> Email: your_email@example.com, Password: *************
+[2026-03-31 08:56:56] INFO | Login form submitted. Taking screenshot...
+[2026-03-31 08:56:56] INFO | Screenshot saved: logs/login_submitted_20260331_085656.png
+[2026-03-31 08:56:56] INFO | Monitoring URL changes for up to 15 seconds...
+[2026-03-31 08:56:59] INFO | Post-submit [3s] Current URL: https://www.docsity.com/en/users/login/
+[2026-03-31 08:57:02] INFO | Post-submit [6s] Current URL: https://www.docsity.com/en/users/login/
+[2026-03-31 08:57:05] INFO | Post-submit [9s] Current URL: https://www.docsity.com/en/users/login/
+[2026-03-31 08:57:08] INFO | Post-submit [12s] Current URL: https://www.docsity.com/en/users/login/
+[2026-03-31 08:57:11] INFO | Post-submit [15s] Current URL: https://www.docsity.com/en/users/login/
+[2026-03-31 08:57:11] WARNING | Still on login page. Credentials may be incorrect or CAPTCHA required.
+[2026-03-31 08:57:11] ERROR | Login issue: Login failed. Check credentials or CAPTCHA.
+[2026-03-31 08:57:11] CRITICAL | Fatal run error: Login failed. Check credentials or CAPTCHA.
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\main.py", line 105, in run
+    ensure_logged_in(driver)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\auth.py", line 133, in ensure_logged_in
+    login(driver)
+    ~~~~~^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\auth.py", line 119, in login
+    raise Exception("Login failed. Check credentials or CAPTCHA.")
+Exception: Login failed. Check credentials or CAPTCHA.
+[2026-03-31 08:57:12] INFO | WebDriver closed.

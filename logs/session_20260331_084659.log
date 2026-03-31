@@ -1,0 +1,57 @@
+[2026-03-31 08:46:59] INFO | Found 5 DOCX/PDF files in docs
+[2026-03-31 08:46:59] INFO | Extracting titles for 5 files...
+[2026-03-31 08:46:59] WARNING | Title truncated from 149 to 90 chars for BIZ 204.docx
+[2026-03-31 08:46:59] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 08:46:59] WARNING | Title truncated from 163 to 90 chars for BIZ.docx
+[2026-03-31 08:46:59] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 08:46:59] WARNING | Title truncated from 98 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 08:46:59] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed A+ Success Gu
+[2026-03-31 08:46:59] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured A+ Success Guaranteed
+[2026-03-31 08:46:59] WARNING | Title truncated from 107 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 08:46:59] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed A+ S
+[2026-03-31 08:46:59] INFO | Deleted cached undetected_chromedriver at C:\Users\user\AppData\Roaming\undetected_chromedriver\undetected_chromedriver.exe
+[2026-03-31 08:47:11] INFO | Chrome WebDriver started. Waiting 5s for full initialization...
+[2026-03-31 08:47:16] INFO | Checking login status by navigating to /profile/...
+[2026-03-31 08:47:22] INFO | Landed on URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 08:47:22] INFO | is_logged_in() returned: False
+[2026-03-31 08:47:22] INFO | Starting login flow...
+[2026-03-31 08:47:28] INFO | Taking screenshot of login page...
+[2026-03-31 08:47:28] INFO | Screenshot saved: logs/login_page_loaded_20260331_084728.png
+[2026-03-31 08:47:48] WARNING | Login issue: Message: 
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xc5cdf3+10b03]
+	undetected_chromedriver!GetHandleVerifier [0xc5cf24+10c34]
+	undetected_chromedriver!(No symbol) [0xa42120]
+	undetected_chromedriver!(No symbol) [0xa8abca]
+	undetected_chromedriver!(No symbol) [0xa8ae6b]
+	undetected_chromedriver!(No symbol) [0xacd0b2]
+	undetected_chromedriver!(No symbol) [0xaadb54]
+	undetected_chromedriver!(No symbol) [0xaca9a5]
+	undetected_chromedriver!(No symbol) [0xaad8a6]
+	undetected_chromedriver!(No symbol) [0xa80229]
+	undetected_chromedriver!(No symbol) [0xa80fe4]
+	undetected_chromedriver!GetHandleVerifier [0xec48b9+2785c9]
+	undetected_chromedriver!GetHandleVerifier [0xebfeb5+273bc5]
+	undetected_chromedriver!GetHandleVerifier [0xede06b+291d7b]
+	undetected_chromedriver!GetHandleVerifier [0xc75cc8+299d8]
+	undetected_chromedriver!GetHandleVerifier [0xc7d9fd+3170d]
+	undetected_chromedriver!GetHandleVerifier [0xc658c8+195d8]
+	undetected_chromedriver!GetHandleVerifier [0xc65a92+197a2]
+	undetected_chromedriver!GetHandleVerifier [0xc4ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x759d5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7722d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7722d7a1+231]
+
+[2026-03-31 08:47:48] INFO | Please log in manually if browser is open, or ensure valid session cookies.
+[2026-03-31 08:47:48] INFO | 
+═══ PROCESSING BATCH 1/1 ═══
+[2026-03-31 08:47:48] INFO | Navigating to https://www.docsity.com/en/documents/upload/
+[2026-03-31 08:47:55] CRITICAL | Fatal run error: Failed to reach the upload page.
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\main.py", line 111, in run
+    navigate_to_upload(driver)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\uploader.py", line 14, in navigate_to_upload
+    raise Exception("Failed to reach the upload page.")
+Exception: Failed to reach the upload page.
+[2026-03-31 08:47:56] INFO | WebDriver closed.

@@ -1,0 +1,70 @@
+[2026-03-31 09:07:00] INFO | Found 5 DOCX/PDF files in docs
+[2026-03-31 09:07:00] INFO | Extracting titles for 5 files...
+[2026-03-31 09:07:00] WARNING | Title truncated from 149 to 90 chars for BIZ 204.docx
+[2026-03-31 09:07:00] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 09:07:00] WARNING | Title truncated from 163 to 90 chars for BIZ.docx
+[2026-03-31 09:07:00] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 09:07:00] WARNING | Title truncated from 98 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 09:07:00] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed A+ Success Gu
+[2026-03-31 09:07:00] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured A+ Success Guaranteed
+[2026-03-31 09:07:00] WARNING | Title truncated from 107 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 09:07:00] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed A+ S
+[2026-03-31 09:07:00] INFO | Deleted cached undetected_chromedriver at C:\Users\user\AppData\Roaming\undetected_chromedriver\undetected_chromedriver.exe
+[2026-03-31 09:07:10] INFO | Chrome WebDriver started. Waiting 5s for full initialization...
+[2026-03-31 09:07:15] INFO | Checking login status on current page...
+[2026-03-31 09:07:15] INFO | is_logged_in() returned: False
+[2026-03-31 09:07:15] INFO | Starting login flow...
+[2026-03-31 09:07:19] INFO | Waiting 5 seconds for login page to fully render...
+[2026-03-31 09:07:24] INFO | Taking screenshot of login page...
+[2026-03-31 09:07:35] INFO | Screenshot saved: logs/login_page_loaded_20260331_090724.png
+[2026-03-31 09:07:35] INFO | Found Cookie consent module in page source. Looking for Accept button...
+[2026-03-31 09:07:38] INFO | No cookie banner appeared.
+[2026-03-31 09:07:40] INFO | Filled credentials -> Email: firstsophia742@gmail.com, Password: ***********
+[2026-03-31 09:07:40] INFO | Login form submitted. Taking screenshot...
+[2026-03-31 09:07:41] INFO | Screenshot saved: logs/login_submitted_20260331_090740.png
+[2026-03-31 09:07:41] INFO | Monitoring URL changes for up to 15 seconds...
+[2026-03-31 09:07:44] INFO | Post-submit [3s] Current URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 09:07:48] INFO | Post-submit [6s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:07:51] INFO | Post-submit [9s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:07:54] INFO | Post-submit [12s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:07:57] INFO | Post-submit [15s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:07:57] INFO | Login successful.
+[2026-03-31 09:07:57] INFO | 
+═══ PROCESSING BATCH 1/1 ═══
+[2026-03-31 09:07:57] INFO | Navigating to https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:08:02] INFO | Uploading 5 files...
+[2026-03-31 09:08:03] INFO | Files injected into input. Waiting for processing...
+[2026-03-31 09:09:33] WARNING | Warning: Did not clearly detect all 5 success indicators within 90s, continuing anyway... Message: 
+
+[2026-03-31 09:09:37] INFO | Confirming batch and proceeding...
+[2026-03-31 09:09:59] WARNING | Attempt 1/3 failed for confirm_batch: TimeoutException - Message: 
+
+[2026-03-31 09:09:59] INFO | Retrying in 5 seconds...
+[2026-03-31 09:10:04] INFO | Confirming batch and proceeding...
+[2026-03-31 09:10:26] WARNING | Attempt 2/3 failed for confirm_batch: TimeoutException - Message: 
+
+[2026-03-31 09:10:26] INFO | Retrying in 5 seconds...
+[2026-03-31 09:10:31] INFO | Confirming batch and proceeding...
+[2026-03-31 09:10:53] WARNING | Attempt 3/3 failed for confirm_batch: TimeoutException - Message: 
+
+[2026-03-31 09:10:53] ERROR | Function confirm_batch definitively failed after 3 attempts.
+[2026-03-31 09:10:53] INFO | Screenshot saved: logs/retry_fail_confirm_batch_20260331_091053.png
+[2026-03-31 09:10:53] CRITICAL | Fatal run error: Message: 
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\main.py", line 121, in run
+    confirm_batch(driver)
+    ~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\utils.py", line 105, in wrapper
+    raise exc
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\utils.py", line 97, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\uploader.py", line 68, in confirm_batch
+    next_btn = wait_clickable(driver, By.XPATH, "//button[contains(., 'Next')] | //button[contains(., 'Continue')]")
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\utils.py", line 76, in wait_clickable
+    return WebDriverWait(driver, timeout).until(EC.element_to_be_clickable((by, locator)))
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+
+[2026-03-31 09:10:54] INFO | WebDriver closed.

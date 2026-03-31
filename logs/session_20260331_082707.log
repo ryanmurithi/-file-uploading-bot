@@ -1,0 +1,182 @@
+[2026-03-31 08:27:07] INFO | Found 48 DOCX/PDF files in docs
+[2026-03-31 08:27:07] INFO | Extracting titles for 48 files...
+[2026-03-31 08:27:07] WARNING | Title truncated from 123 to 90 chars for ATI Elimination Test Questions and Answers.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI Elimination Test Questions and Answers.docx"]: ATI Elimination Test Questions and Answers: Urinary and Bowel Elimination 2026, Exams of N
+[2026-03-31 08:27:07] WARNING | Title truncated from 118 to 90 chars for ATI MED SURG CONTENT MASTERY PRACTICE.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI MED SURG CONTENT MASTERY PRACTICE.docx"]: ATI MED SURG CONTENT MASTERY PRACTICE/MUST HAVE /ALREADY GRADEDA+ 2026, Exams of Nursing G
+[2026-03-31 08:27:07] WARNING | Title truncated from 127 to 90 chars for ATI MH.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI MH.docx"]: ATI MH-Unit 4 + 5 Study Guide (Latest 2026 Update) With Detailed Solutions-William , Exams
+[2026-03-31 08:27:07] WARNING | Title truncated from 92 to 90 chars for ATI Mental Health Nursing Review Exam 2025.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI Mental Health Nursing Review Exam 2025.docx"]: ATI Mental Health Nursing Review Exam 2025/2025, Exams of Nursing Assured Success Guarante
+[2026-03-31 08:27:07] WARNING | Title truncated from 127 to 90 chars for ATI PN FUNDAMENTALS PRACTICE EXAM 2 WITH NGN.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI PN FUNDAMENTALS PRACTICE EXAM 2 WITH NGN.docx"]: ATI PN FUNDAMENTALS PRACTICE EXAM 2 WITH NGN ( 2026) QUESTIONS AND REVISED CORRECT, Exams 
+[2026-03-31 08:27:07] WARNING | Title truncated from 135 to 90 chars for ATI PN PREDICTOR PART II ASSESMENT A.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI PN PREDICTOR PART II ASSESMENT A.docx"]: ATI PN PREDICTOR PART II ASSESMENT A+ ACED - EXAM QUESTIONS & MODEL ANSWERS NEWEST UPDATES
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI RN Mental Health Nursing Exam 2025.docx"]: ATI RN Mental Health Nursing Exam 2025/2026, Exams of Nursing Graded Success Guaranteed
+[2026-03-31 08:27:07] WARNING | Title truncated from 112 to 90 chars for ATI RN Nutrition Online Practice 2025.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI RN Nutrition Online Practice 2025.docx"]: ATI RN Nutrition Online Practice 2025/2026 A questions and solutions, Exams of Nursing Gra
+[2026-03-31 08:27:07] WARNING | Title truncated from 132 to 90 chars for ATI RN PHARMACOLOGY 2026 PROCTORED NEWEST FINAL ASSESSMENT EXAM WITH NGN.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI RN PHARMACOLOGY 2026 PROCTORED NEWEST FINAL ASSESSMENT EXAM WITH NGN.docx"]: ATI RN PHARMACOLOGY 2026 PROCTORED NEWEST FINAL ASSESSMENT EXAM WITH NGN (180 QUESTION), E
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI TEAS Test.docx"]: ATI TEAS Test | ATI TEAS Test, Exams of Nursing Guaranteed Success Guaranteed
+[2026-03-31 08:27:07] WARNING | Title truncated from 109 to 90 chars for ATI.docx
+[2026-03-31 08:27:07] INFO | Extracted title (Success match) ["ATI.docx"]: ATI: SENSORY PERCEPTION TEST VERIFIED ANSWERS /REVISION USE /2026 Exams of Nursing Assured
+[2026-03-31 08:27:08] WARNING | Title truncated from 130 to 90 chars for ATLS POST TEST 4 LATEST VERSIONS.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["ATLS POST TEST 4 LATEST VERSIONS.docx"]: ATLS POST TEST 4 LATEST VERSIONS, EXAMS QUESTIONS AND ANSWERS, A+ GUIDE LATEST 2026 1, Exa
+[2026-03-31 08:27:08] WARNING | Title truncated from 126 to 90 chars for ATLS POST TEST.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["ATLS POST TEST.docx"]: ATLS POST TEST (ADVANCED TRAUMA LIFE SUPPORT −SOAL POST TEST) GRADE A+ Q & A 2026, Exams o
+[2026-03-31 08:27:08] WARNING | Title truncated from 125 to 90 chars for ATLS PRE POST TESTS COMPILED EXAM SCRIPT 2026 COMPLETE QUESTIONS AND SOLUTIONS GRADED A.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["ATLS PRE POST TESTS COMPILED EXAM SCRIPT 2026 COMPLETE QUESTIONS AND SOLUTIONS GRADED A.docx"]: ATLS PRE POST TESTS COMPILED EXAM SCRIPT 2026 COMPLETE QUESTIONS AND SOLUTIONS GRADED A+, 
+[2026-03-31 08:27:08] WARNING | Title truncated from 121 to 90 chars for AWHONN Advanced Fetal Heart Monitoring Course.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["AWHONN Advanced Fetal Heart Monitoring Course.docx"]: AWHONN Advanced Fetal Heart Monitoring Course: Exam Questions and Answers, Exams of Nursin
+[2026-03-31 08:27:08] WARNING | Title truncated from 124 to 90 chars for AWHONN INTERMEDIATE FETAL MONITORING EXAM 2025.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["AWHONN INTERMEDIATE FETAL MONITORING EXAM 2025.docx"]: AWHONN INTERMEDIATE FETAL MONITORING EXAM 2025/2026 WITH 100% ACCURATE SOLUTIONS, Exams of
+[2026-03-31 08:27:08] WARNING | Title truncated from 130 to 90 chars for AWHONN NOE1.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["AWHONN NOE1.docx"]: AWHONN NOEP - Module 13 - Lactation Support in the NICU Exam Questions And Answers, Exams 
+[2026-03-31 08:27:08] WARNING | Title truncated from 138 to 90 chars for AWHONN NOEP.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["AWHONN NOEP.docx"]: AWHONN NOEP - Module 11 - Issues Affecting the Late Preterm Infant Exam Questions And Answ
+[2026-03-31 08:27:08] WARNING | Title truncated from 108 to 90 chars for AXA PH Traditional Life Insurance Exam Questions and Answers.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["AXA PH Traditional Life Insurance Exam Questions and Answers.docx"]: AXA PH Traditional Life Insurance Exam Questions and Answers, Exams of Nursing Guaranteed 
+[2026-03-31 08:27:08] WARNING | Title truncated from 98 to 90 chars for AZ BARBER FINAL 2025.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["AZ BARBER FINAL 2025.docx"]: AZ BARBER FINAL 2025/2026 WITH 100% ACCURATE SOLUTIONS, Exams of Nursing Graded Success Gu
+[2026-03-31 08:27:08] WARNING | Title truncated from 139 to 90 chars for Atypical Antipsychotics and Typical Antipsychotics 2026.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Atypical Antipsychotics and Typical Antipsychotics 2026.docx"]: Atypical Antipsychotics and Typical Antipsychotics 2026: Mechanisms of Action and Side Eff
+[2026-03-31 08:27:08] WARNING | Title truncated from 106 to 90 chars for Aviation Maintenance Exam Q.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Aviation Maintenance Exam Q.docx"]: Aviation Maintenance Exam Q&A 2026: Comprehensive Study Guide, Exams of Nursing Assured Su
+[2026-03-31 08:27:08] WARNING | Title truncated from 96 to 90 chars for BARBER EXAM 1 2025.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BARBER EXAM 1 2025.docx"]: BARBER EXAM 1 2025/2026 WITH 100% ACCURATE SOLUTIONS, Exams of Nursing Graded Success Guar
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BCIS 3610 Exam 1 Review 2026.docx"]: BCIS 3610 Exam 1 Review 2026: Chapters 1-4, Exams of Nursing Assured Success Guaranteed
+[2026-03-31 08:27:08] WARNING | Title truncated from 137 to 90 chars for BHON150 Exam 3 Study Guide 2026.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BHON150 Exam 3 Study Guide 2026.docx"]: BHON150 Exam 3 Study Guide 2026: Innovation, Problem Solving, and Business Model Developme
+[2026-03-31 08:27:08] WARNING | Title truncated from 95 to 90 chars for BIO 201 Exam Objectives.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIO 201 Exam Objectives.docx"]: BIO 201 Exam Objectives: Comprehensive Biology Q&A, Exams of Nursing Assured Success Guara
+[2026-03-31 08:27:08] WARNING | Title truncated from 120 to 90 chars for BIO 210 LEC 2026 Exam 2 Questions and Answers.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIO 210 LEC 2026 Exam 2 Questions and Answers.docx"]: BIO 210 LEC 2026 Exam 2 Questions and Answers- Greenville Technical College, Exams of Nurs
+[2026-03-31 08:27:08] WARNING | Title truncated from 151 to 90 chars for BIO-EX002.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIO-EX002.docx"]: BIO-EX002 The Origins of Cell Theory — Discovering the Building Blocks of Life from Hooke,
+[2026-03-31 08:27:08] WARNING | Title truncated from 113 to 90 chars for BIO-EX101.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIO-EX101.docx"]: BIO-EX101 — Ultimate Biology Essentials Q&A Guide.pdf,Latest 2025.2026 Exams of Biology|Gr
+[2026-03-31 08:27:08] WARNING | Title truncated from 147 to 90 chars for BIO302.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIO302.docx"]: BIO-302 Thermodynamics & Cellular Energy Master Study Guide — ATP, Enzymes, and Energy ,La
+[2026-03-31 08:27:08] WARNING | Title truncated from 138 to 90 chars for BIO305.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIO305.docx"]: BIO305 – Ecophysiology The Science of Plant Function and Environmental Interaction (2025/2
+[2026-03-31 08:27:08] WARNING | Title truncated from 105 to 90 chars for BIOCHEMISTRY.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIOCHEMISTRY.docx"]: Biochemistry Final Exam - Portage Learning, Latest 2026 Exams of Nursing Update|Graded Suc
+[2026-03-31 08:27:08] WARNING | Title truncated from 118 to 90 chars for BIOD 151 Module 2 Exam Anatomy.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIOD 151 Module 2 Exam Anatomy.docx"]: BIOD 151 Module 2 Exam Anatomy & Physiology 1 | Portage Learning 2025\2026, Exams of Nursi
+[2026-03-31 08:27:08] WARNING | Title truncated from 100 to 90 chars for BIOD 151.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIOD 151.docx"]: BIOD 151/A & P 1 Lab 7 Exam...Portage Learning 2026-2027, Exams of Nursing Graded Success 
+[2026-03-31 08:27:08] WARNING | Title truncated from 114 to 90 chars for BIOD151.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIOD151.docx"]: BIOD 151/A&P 1 Module 5 Exam portage learning Lately Updated 2025.2026, Exams of Nursing|G
+[2026-03-31 08:27:08] WARNING | Title truncated from 106 to 90 chars for BIOL 1201 EXAM 3 LSU 2026.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIOL 1201 EXAM 3 LSU 2026.docx"]: BIOL 1201 EXAM 3 LSU 2026: Cell Biology Questions and Answers, Exams of Nursing Assured Su
+[2026-03-31 08:27:08] WARNING | Title truncated from 146 to 90 chars for BIZ 204.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 08:27:08] WARNING | Title truncated from 160 to 90 chars for BIZ.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 08:27:08] WARNING | Title truncated from 95 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed Success Guara
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured Success Guaranteed
+[2026-03-31 08:27:08] WARNING | Title truncated from 104 to 90 chars for Back Pain Diagnosis 2026.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Back Pain Diagnosis 2026.docx"]: Back Pain Diagnosis 2026: A Clinical Case Study Approach, Exams of Nursing Guaranteed Succ
+[2026-03-31 08:27:08] WARNING | Title truncated from 124 to 90 chars for Basic Dysrhythmias 2025.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Basic Dysrhythmias 2025.docx"]: Basic Dysrhythmias 2025/2026: Questions and Answers for Healthcare Professionals, Exams of
+[2026-03-31 08:27:08] WARNING | Title truncated from 117 to 90 chars for Basic Nursing 2026.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Basic Nursing 2026.docx"]: Basic Nursing 2026: Essential Skills and Procedures for Nursing Students, Exams of Nursing
+[2026-03-31 08:27:08] WARNING | Title truncated from 117 to 90 chars for Behavioral Health Exam Q.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Behavioral Health Exam Q.docx"]: Behavioral Health Exam Q&A 2026: Screening, Treatment, and Management, Exams of Nursing Gu
+[2026-03-31 08:27:08] WARNING | Title truncated from 131 to 90 chars for Benign Prostatic Hyperplasia.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Benign Prostatic Hyperplasia.docx"]: Benign Prostatic Hyperplasia (BPH) Case Study 2026: Clinical Evaluation and Management, Ex
+[2026-03-31 08:27:08] WARNING | Title truncated from 92 to 90 chars for Biochemistry Final Exam 2026.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Biochemistry Final Exam 2026.docx"]: Biochemistry Final Exam 2026 - Portage Learning, Exams of Nursing Assured Success Guarante
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Biology and Chemistry Q.docx"]: Biology and Chemistry Q&A 2026: Exam Prep, Exams of Nursing Guaranteed Success Guaranteed
+[2026-03-31 08:27:08] WARNING | Title truncated from 104 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 08:27:08] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed Succ
+[2026-03-31 08:27:08] INFO | === DRY RUN MODE: No submissions ===
+[2026-03-31 08:27:08] INFO | [Batch 1]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: ATI Elimination Test Questions and Answers.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI Elimination Test Questions and Answers: Urinary and Bowel Elimination 2026, Exams of N
+[2026-03-31 08:27:08] INFO |   Item: ATI MED SURG CONTENT MASTERY PRACTICE.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI MED SURG CONTENT MASTERY PRACTICE/MUST HAVE /ALREADY GRADEDA+ 2026, Exams of Nursing G
+[2026-03-31 08:27:08] INFO |   Item: ATI MH.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI MH-Unit 4 + 5 Study Guide (Latest 2026 Update) With Detailed Solutions-William , Exams
+[2026-03-31 08:27:08] INFO |   Item: ATI Mental Health Nursing Review Exam 2025.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI Mental Health Nursing Review Exam 2025/2025, Exams of Nursing Assured Success Guarante
+[2026-03-31 08:27:08] INFO |   Item: ATI PN FUNDAMENTALS PRACTICE EXAM 2 WITH NGN.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI PN FUNDAMENTALS PRACTICE EXAM 2 WITH NGN ( 2026) QUESTIONS AND REVISED CORRECT, Exams 
+[2026-03-31 08:27:08] INFO | [Batch 2]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: ATI PN PREDICTOR PART II ASSESMENT A.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI PN PREDICTOR PART II ASSESMENT A+ ACED - EXAM QUESTIONS & MODEL ANSWERS NEWEST UPDATES
+[2026-03-31 08:27:08] INFO |   Item: ATI RN Mental Health Nursing Exam 2025.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI RN Mental Health Nursing Exam 2025/2026, Exams of Nursing Graded Success Guaranteed
+[2026-03-31 08:27:08] INFO |   Item: ATI RN Nutrition Online Practice 2025.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI RN Nutrition Online Practice 2025/2026 A questions and solutions, Exams of Nursing Gra
+[2026-03-31 08:27:08] INFO |   Item: ATI RN PHARMACOLOGY 2026 PROCTORED NEWEST FINAL ASSESSMENT EXAM WITH NGN.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI RN PHARMACOLOGY 2026 PROCTORED NEWEST FINAL ASSESSMENT EXAM WITH NGN (180 QUESTION), E
+[2026-03-31 08:27:08] INFO |   Item: ATI TEAS Test.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI TEAS Test | ATI TEAS Test, Exams of Nursing Guaranteed Success Guaranteed
+[2026-03-31 08:27:08] INFO | [Batch 3]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: ATI.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATI: SENSORY PERCEPTION TEST VERIFIED ANSWERS /REVISION USE /2026 Exams of Nursing Assured
+[2026-03-31 08:27:08] INFO |   Item: ATLS POST TEST 4 LATEST VERSIONS.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATLS POST TEST 4 LATEST VERSIONS, EXAMS QUESTIONS AND ANSWERS, A+ GUIDE LATEST 2026 1, Exa
+[2026-03-31 08:27:08] INFO |   Item: ATLS POST TEST.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATLS POST TEST (ADVANCED TRAUMA LIFE SUPPORT −SOAL POST TEST) GRADE A+ Q & A 2026, Exams o
+[2026-03-31 08:27:08] INFO |   Item: ATLS PRE POST TESTS COMPILED EXAM SCRIPT 2026 COMPLETE QUESTIONS AND SOLUTIONS GRADED A.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: ATLS PRE POST TESTS COMPILED EXAM SCRIPT 2026 COMPLETE QUESTIONS AND SOLUTIONS GRADED A+, 
+[2026-03-31 08:27:08] INFO |   Item: AWHONN Advanced Fetal Heart Monitoring Course.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: AWHONN Advanced Fetal Heart Monitoring Course: Exam Questions and Answers, Exams of Nursin
+[2026-03-31 08:27:08] INFO | [Batch 4]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: AWHONN INTERMEDIATE FETAL MONITORING EXAM 2025.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: AWHONN INTERMEDIATE FETAL MONITORING EXAM 2025/2026 WITH 100% ACCURATE SOLUTIONS, Exams of
+[2026-03-31 08:27:08] INFO |   Item: AWHONN NOE1.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: AWHONN NOEP - Module 13 - Lactation Support in the NICU Exam Questions And Answers, Exams 
+[2026-03-31 08:27:08] INFO |   Item: AWHONN NOEP.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: AWHONN NOEP - Module 11 - Issues Affecting the Late Preterm Infant Exam Questions And Answ
+[2026-03-31 08:27:08] INFO |   Item: AXA PH Traditional Life Insurance Exam Questions and Answers.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: AXA PH Traditional Life Insurance Exam Questions and Answers, Exams of Nursing Guaranteed 
+[2026-03-31 08:27:08] INFO |   Item: AZ BARBER FINAL 2025.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: AZ BARBER FINAL 2025/2026 WITH 100% ACCURATE SOLUTIONS, Exams of Nursing Graded Success Gu
+[2026-03-31 08:27:08] INFO | [Batch 5]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: Atypical Antipsychotics and Typical Antipsychotics 2026.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: Atypical Antipsychotics and Typical Antipsychotics 2026: Mechanisms of Action and Side Eff
+[2026-03-31 08:27:08] INFO |   Item: Aviation Maintenance Exam Q.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: Aviation Maintenance Exam Q&A 2026: Comprehensive Study Guide, Exams of Nursing Assured Su
+[2026-03-31 08:27:08] INFO |   Item: BARBER EXAM 1 2025.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BARBER EXAM 1 2025/2026 WITH 100% ACCURATE SOLUTIONS, Exams of Nursing Graded Success Guar
+[2026-03-31 08:27:08] INFO |   Item: BCIS 3610 Exam 1 Review 2026.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BCIS 3610 Exam 1 Review 2026: Chapters 1-4, Exams of Nursing Assured Success Guaranteed
+[2026-03-31 08:27:08] INFO |   Item: BHON150 Exam 3 Study Guide 2026.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BHON150 Exam 3 Study Guide 2026: Innovation, Problem Solving, and Business Model Developme
+[2026-03-31 08:27:08] INFO | [Batch 6]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: BIO 201 Exam Objectives.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIO 201 Exam Objectives: Comprehensive Biology Q&A, Exams of Nursing Assured Success Guara
+[2026-03-31 08:27:08] INFO |   Item: BIO 210 LEC 2026 Exam 2 Questions and Answers.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIO 210 LEC 2026 Exam 2 Questions and Answers- Greenville Technical College, Exams of Nurs
+[2026-03-31 08:27:08] INFO |   Item: BIO-EX002.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIO-EX002 The Origins of Cell Theory — Discovering the Building Blocks of Life from Hooke,
+[2026-03-31 08:27:08] INFO |   Item: BIO-EX101.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIO-EX101 — Ultimate Biology Essentials Q&A Guide.pdf,Latest 2025.2026 Exams of Biology|Gr
+[2026-03-31 08:27:08] INFO |   Item: BIO302.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIO-302 Thermodynamics & Cellular Energy Master Study Guide — ATP, Enzymes, and Energy ,La
+[2026-03-31 08:27:08] INFO | [Batch 7]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: BIO305.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIO305 – Ecophysiology The Science of Plant Function and Environmental Interaction (2025/2
+[2026-03-31 08:27:08] INFO |   Item: BIOCHEMISTRY.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: Biochemistry Final Exam - Portage Learning, Latest 2026 Exams of Nursing Update|Graded Suc
+[2026-03-31 08:27:08] INFO |   Item: BIOD 151 Module 2 Exam Anatomy.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIOD 151 Module 2 Exam Anatomy & Physiology 1 | Portage Learning 2025\2026, Exams of Nursi
+[2026-03-31 08:27:08] INFO |   Item: BIOD 151.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIOD 151/A & P 1 Lab 7 Exam...Portage Learning 2026-2027, Exams of Nursing Graded Success 
+[2026-03-31 08:27:08] INFO |   Item: BIOD151.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIOD 151/A&P 1 Module 5 Exam portage learning Lately Updated 2025.2026, Exams of Nursing|G
+[2026-03-31 08:27:08] INFO | [Batch 8]: 5 files
+[2026-03-31 08:27:08] INFO |   Item: BIOL 1201 EXAM 3 LSU 2026.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIOL 1201 EXAM 3 LSU 2026: Cell Biology Questions and Answers, Exams of Nursing Assured Su
+[2026-03-31 08:27:08] INFO |   Item: BIZ 204.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 08:27:08] INFO |   Item: BIZ.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 08:27:08] INFO |   Item: BKAT Study Questions.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed Success Guara
+[2026-03-31 08:27:08] INFO |   Item: BLS Exam Questions and Answers 2026.docx
+[2026-03-31 08:27:08] INFO |   Extracted Title: BLS Exam Questions and Answers 2026, Exams of Nursing Assured Success Guaranteed

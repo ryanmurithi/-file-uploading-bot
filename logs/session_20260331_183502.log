@@ -1,0 +1,193 @@
+[2026-03-31 18:35:41] INFO | Found 5 DOCX/PDF files in docs
+[2026-03-31 18:35:41] INFO | Extracting titles for 5 files...
+[2026-03-31 18:35:41] WARNING | Title truncated from 149 to 90 chars for BIZ 204.docx
+[2026-03-31 18:35:41] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 18:35:42] WARNING | Title truncated from 163 to 90 chars for BIZ.docx
+[2026-03-31 18:35:42] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 18:35:42] WARNING | Title truncated from 98 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 18:35:42] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed A+ Success Gu
+[2026-03-31 18:35:42] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured A+ Success Guaranteed
+[2026-03-31 18:35:42] WARNING | Title truncated from 107 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 18:35:42] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed A+ S
+[2026-03-31 18:35:42] INFO | Deleted cached undetected_chromedriver at C:\Users\user\AppData\Roaming\undetected_chromedriver\undetected_chromedriver.exe
+[2026-03-31 18:35:54] INFO | Chrome WebDriver started. Waiting 5s for full initialization...
+[2026-03-31 18:35:59] INFO | Checking login status on current page...
+[2026-03-31 18:35:59] INFO | is_logged_in() returned: False
+[2026-03-31 18:35:59] INFO | Starting login flow...
+[2026-03-31 18:36:06] INFO | Waiting 5 seconds for login page to fully render...
+[2026-03-31 18:36:11] INFO | Taking screenshot of login page...
+[2026-03-31 18:36:11] INFO | Screenshot saved: logs/login_page_loaded_20260331_183611.png
+[2026-03-31 18:36:11] WARNING | Cloudflare challenge detected! Waiting 15s to pass automatically...
+[2026-03-31 18:36:26] INFO | Screenshot saved: logs/after_cloudflare_wait_20260331_183626.png
+[2026-03-31 18:36:26] INFO | Found Cookie consent module in page source. Looking for Accept button...
+[2026-03-31 18:36:29] INFO | No cookie banner appeared.
+[2026-03-31 18:36:32] INFO | Filled credentials -> Email: firstsophia742@gmail.com, Password: ***********
+[2026-03-31 18:36:32] INFO | Login form submitted. Taking screenshot...
+[2026-03-31 18:36:32] INFO | Screenshot saved: logs/login_submitted_20260331_183632.png
+[2026-03-31 18:36:32] INFO | Monitoring URL changes for up to 15 seconds...
+[2026-03-31 18:36:35] INFO | Post-submit [3s] Current URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 18:36:38] INFO | Post-submit [6s] Current URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 18:36:41] INFO | Post-submit [9s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 18:36:44] INFO | Post-submit [12s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 18:36:47] INFO | Post-submit [15s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 18:36:47] INFO | Login successful.
+[2026-03-31 18:36:47] INFO | 
+═══ PROCESSING BATCH 1/1 ═══
+[2026-03-31 18:36:47] INFO | Navigating to https://www.docsity.com/en/documents/upload/
+[2026-03-31 18:36:52] INFO | Uploading 5 files...
+[2026-03-31 18:36:52] INFO | Files injected into input. Waiting for processing...
+[2026-03-31 18:37:11] INFO | All files processed and accordion forms are ready.
+[2026-03-31 18:37:15] INFO | Confirming batch (Authorship Checkbox)...
+[2026-03-31 18:37:18] WARNING | Could not find any checkbox on the confirmation page.
+[2026-03-31 18:37:20] INFO | Clicked Next on confirmation page.
+[2026-03-31 18:37:23] INFO | Screenshot saved: logs/after_confirm_batch_next_20260331_183723.png
+[2026-03-31 18:37:23] INFO | Processing File 1/5: BIZ 204.docx
+[2026-03-31 18:37:23] INFO | --- Filling Accordion for BIZ 204.docx -> Title [BIZ-204 Business Organizations & Corpora...]
+[2026-03-31 18:37:25] INFO | Filling Step 1
+[2026-03-31 18:37:47] WARNING | Could not set academic year: Message: 
+
+[2026-03-31 18:37:50] INFO | Filling Step 2
+[2026-03-31 18:37:55] WARNING | Failed to set Document Type: No visible element matched //button[@id='type-toggle-button'] | //label[contains(., 'What type of document')]/following-sibling::div//button
+[2026-03-31 18:37:55] WARNING | Failed to select Typology Radio: No visible element matched //span[text()='Exams']/preceding-sibling::input | //label[contains(text(), 'Exams')]
+[2026-03-31 18:37:58] INFO | Filling Step 3
+[2026-03-31 18:37:58] WARNING | Failed to set Title/Description: No visible element matched //input[@name='title'] | //label[contains(., 'title')]/following-sibling::div//input | //input[@type='text']
+[2026-03-31 18:38:00] INFO | Clicked Upload for BIZ 204.docx
+[2026-03-31 18:38:04] INFO | Processing File 2/5: BIZ.docx
+[2026-03-31 18:38:04] INFO | --- Filling Accordion for BIZ.docx -> Title [BIZ-START2025 Entrepreneurship & E-Comme...]
+[2026-03-31 18:38:07] INFO | Filling Step 1
+[2026-03-31 18:38:12] INFO | Filling Step 2
+[2026-03-31 18:38:22] INFO | Filling Step 3
+[2026-03-31 18:38:51] WARNING | Failed to set Title/Description: Message: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xc1cdf3+10b03]
+	undetected_chromedriver!GetHandleVerifier [0xc1cf24+10c34]
+	undetected_chromedriver!(No symbol) [0xa01f5e]
+	undetected_chromedriver!(No symbol) [0xa46ccf]
+	undetected_chromedriver!(No symbol) [0xa45a20]
+	undetected_chromedriver!(No symbol) [0xa6db0c]
+	undetected_chromedriver!(No symbol) [0xa416e4]
+	undetected_chromedriver!(No symbol) [0xa6dcd4]
+	undetected_chromedriver!(No symbol) [0xa8a9a5]
+	undetected_chromedriver!(No symbol) [0xa6d8a6]
+	undetected_chromedriver!(No symbol) [0xa40229]
+	undetected_chromedriver!(No symbol) [0xa40fe4]
+	undetected_chromedriver!GetHandleVerifier [0xe848b9+2785c9]
+	undetected_chromedriver!GetHandleVerifier [0xe7feb5+273bc5]
+	undetected_chromedriver!GetHandleVerifier [0xe9e06b+291d7b]
+	undetected_chromedriver!GetHandleVerifier [0xc35cc8+299d8]
+	undetected_chromedriver!GetHandleVerifier [0xc3d9fd+3170d]
+	undetected_chromedriver!GetHandleVerifier [0xc258c8+195d8]
+	undetected_chromedriver!GetHandleVerifier [0xc25a92+197a2]
+	undetected_chromedriver!GetHandleVerifier [0xc0ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x759d5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7722d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7722d7a1+231]
+
+[2026-03-31 18:38:53] INFO | Clicked Upload for BIZ.docx
+[2026-03-31 18:38:58] INFO | Processing File 3/5: BKAT Study Questions.docx
+[2026-03-31 18:38:58] INFO | --- Filling Accordion for BKAT Study Questions.docx -> Title [BKAT Study Questions & Answers 2026: Car...]
+[2026-03-31 18:39:00] INFO | Filling Step 1
+[2026-03-31 18:39:05] INFO | Filling Step 2
+[2026-03-31 18:39:17] INFO | Filling Step 3
+[2026-03-31 18:39:52] CRITICAL | Fatal run error: Failed to click Upload on Step 3: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=146.0.7680.165); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xc1cdf3+10b03]
+	undetected_chromedriver!GetHandleVerifier [0xc1cf24+10c34]
+	undetected_chromedriver!(No symbol) [0xa02120]
+	undetected_chromedriver!(No symbol) [0xa08d51]
+	undetected_chromedriver!(No symbol) [0xa0b2bd]
+	undetected_chromedriver!(No symbol) [0xa8b6f1]
+	undetected_chromedriver!(No symbol) [0xa6db0c]
+	undetected_chromedriver!(No symbol) [0xa8a9a5]
+	undetected_chromedriver!(No symbol) [0xa6d8a6]
+	undetected_chromedriver!(No symbol) [0xa40229]
+	undetected_chromedriver!(No symbol) [0xa40fe4]
+	undetected_chromedriver!GetHandleVerifier [0xe848b9+2785c9]
+	undetected_chromedriver!GetHandleVerifier [0xe7feb5+273bc5]
+	undetected_chromedriver!GetHandleVerifier [0xe9e06b+291d7b]
+	undetected_chromedriver!GetHandleVerifier [0xc35cc8+299d8]
+	undetected_chromedriver!GetHandleVerifier [0xc3d9fd+3170d]
+	undetected_chromedriver!GetHandleVerifier [0xc258c8+195d8]
+	undetected_chromedriver!GetHandleVerifier [0xc25a92+197a2]
+	undetected_chromedriver!GetHandleVerifier [0xc0ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x759d5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7722d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7722d7a1+231]
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\form_filler.py", line 131, in fill_form
+    driver.execute_script("arguments[0].click();", upload_btn)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 407, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=146.0.7680.165); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xc1cdf3+10b03]
+	undetected_chromedriver!GetHandleVerifier [0xc1cf24+10c34]
+	undetected_chromedriver!(No symbol) [0xa02120]
+	undetected_chromedriver!(No symbol) [0xa08d51]
+	undetected_chromedriver!(No symbol) [0xa0b2bd]
+	undetected_chromedriver!(No symbol) [0xa8b6f1]
+	undetected_chromedriver!(No symbol) [0xa6db0c]
+	undetected_chromedriver!(No symbol) [0xa8a9a5]
+	undetected_chromedriver!(No symbol) [0xa6d8a6]
+	undetected_chromedriver!(No symbol) [0xa40229]
+	undetected_chromedriver!(No symbol) [0xa40fe4]
+	undetected_chromedriver!GetHandleVerifier [0xe848b9+2785c9]
+	undetected_chromedriver!GetHandleVerifier [0xe7feb5+273bc5]
+	undetected_chromedriver!GetHandleVerifier [0xe9e06b+291d7b]
+	undetected_chromedriver!GetHandleVerifier [0xc35cc8+299d8]
+	undetected_chromedriver!GetHandleVerifier [0xc3d9fd+3170d]
+	undetected_chromedriver!GetHandleVerifier [0xc258c8+195d8]
+	undetected_chromedriver!GetHandleVerifier [0xc25a92+197a2]
+	undetected_chromedriver!GetHandleVerifier [0xc0ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x759d5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7722d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7722d7a1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\main.py", line 126, in run
+    fill_form(driver, extracted_title, file_index, file_path)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\utils.py", line 97, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\form_filler.py", line 135, in fill_form
+    raise Exception(f"Failed to click Upload on Step 3: {e}")
+Exception: Failed to click Upload on Step 3: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=146.0.7680.165); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xc1cdf3+10b03]
+	undetected_chromedriver!GetHandleVerifier [0xc1cf24+10c34]
+	undetected_chromedriver!(No symbol) [0xa02120]
+	undetected_chromedriver!(No symbol) [0xa08d51]
+	undetected_chromedriver!(No symbol) [0xa0b2bd]
+	undetected_chromedriver!(No symbol) [0xa8b6f1]
+	undetected_chromedriver!(No symbol) [0xa6db0c]
+	undetected_chromedriver!(No symbol) [0xa8a9a5]
+	undetected_chromedriver!(No symbol) [0xa6d8a6]
+	undetected_chromedriver!(No symbol) [0xa40229]
+	undetected_chromedriver!(No symbol) [0xa40fe4]
+	undetected_chromedriver!GetHandleVerifier [0xe848b9+2785c9]
+	undetected_chromedriver!GetHandleVerifier [0xe7feb5+273bc5]
+	undetected_chromedriver!GetHandleVerifier [0xe9e06b+291d7b]
+	undetected_chromedriver!GetHandleVerifier [0xc35cc8+299d8]
+	undetected_chromedriver!GetHandleVerifier [0xc3d9fd+3170d]
+	undetected_chromedriver!GetHandleVerifier [0xc258c8+195d8]
+	undetected_chromedriver!GetHandleVerifier [0xc25a92+197a2]
+	undetected_chromedriver!GetHandleVerifier [0xc0ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x759d5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7722d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7722d7a1+231]
+
+[2026-03-31 18:39:52] INFO | WebDriver closed.

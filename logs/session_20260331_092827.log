@@ -1,0 +1,101 @@
+[2026-03-31 09:29:33] INFO | Found 5 DOCX/PDF files in docs
+[2026-03-31 09:29:33] INFO | Extracting titles for 5 files...
+[2026-03-31 09:29:33] WARNING | Title truncated from 149 to 90 chars for BIZ 204.docx
+[2026-03-31 09:29:33] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 09:29:33] WARNING | Title truncated from 163 to 90 chars for BIZ.docx
+[2026-03-31 09:29:33] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 09:29:33] WARNING | Title truncated from 98 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 09:29:33] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed A+ Success Gu
+[2026-03-31 09:29:33] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured A+ Success Guaranteed
+[2026-03-31 09:29:33] WARNING | Title truncated from 107 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 09:29:33] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed A+ S
+[2026-03-31 09:29:33] INFO | Deleted cached undetected_chromedriver at C:\Users\user\AppData\Roaming\undetected_chromedriver\undetected_chromedriver.exe
+[2026-03-31 09:29:46] INFO | Chrome WebDriver started. Waiting 5s for full initialization...
+[2026-03-31 09:29:52] INFO | Checking login status on current page...
+[2026-03-31 09:29:52] INFO | is_logged_in() returned: False
+[2026-03-31 09:29:52] INFO | Starting login flow...
+[2026-03-31 09:29:56] INFO | Waiting 5 seconds for login page to fully render...
+[2026-03-31 09:30:01] INFO | Taking screenshot of login page...
+[2026-03-31 09:30:01] INFO | Screenshot saved: logs/login_page_loaded_20260331_093001.png
+[2026-03-31 09:30:01] WARNING | Cloudflare challenge detected! Waiting 15s to pass automatically...
+[2026-03-31 09:30:16] INFO | Screenshot saved: logs/after_cloudflare_wait_20260331_093016.png
+[2026-03-31 09:30:16] INFO | Found Cookie consent module in page source. Looking for Accept button...
+[2026-03-31 09:30:19] INFO | No cookie banner appeared.
+[2026-03-31 09:30:23] INFO | Filled credentials -> Email: firstsophia742@gmail.com, Password: ***********
+[2026-03-31 09:30:23] INFO | Login form submitted. Taking screenshot...
+[2026-03-31 09:30:23] INFO | Screenshot saved: logs/login_submitted_20260331_093023.png
+[2026-03-31 09:30:23] INFO | Monitoring URL changes for up to 15 seconds...
+[2026-03-31 09:30:26] INFO | Post-submit [3s] Current URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 09:30:29] INFO | Post-submit [6s] Current URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 09:30:32] INFO | Post-submit [9s] Current URL: https://www.docsity.com/en/university/ke/
+[2026-03-31 09:30:35] INFO | Post-submit [12s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:30:38] INFO | Post-submit [15s] Current URL: https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:30:38] INFO | Login successful.
+[2026-03-31 09:30:38] INFO | 
+═══ PROCESSING BATCH 1/1 ═══
+[2026-03-31 09:30:38] INFO | Navigating to https://www.docsity.com/en/documents/upload/
+[2026-03-31 09:30:43] INFO | Uploading 5 files...
+[2026-03-31 09:30:43] INFO | Files injected into input. Waiting for processing...
+[2026-03-31 09:32:13] WARNING | Warning: Did not clearly detect all 5 success indicators within 90s, continuing anyway... Message: 
+
+[2026-03-31 09:32:17] INFO | Confirming batch and proceeding...
+[2026-03-31 09:32:17] INFO | Screenshot saved: logs/confirm_page_start_20260331_093217.png
+[2026-03-31 09:32:17] INFO | Saved confirm page source to logs\confirm_page_source.html
+[2026-03-31 09:32:39] WARNING | Could not find the Next button by text. Logging all visible buttons:
+[2026-03-31 09:32:39] INFO | Visible Button: '' (Class: sc-iBkjds gwHKAy)
+[2026-03-31 09:32:40] INFO | Visible Button: '' (Class: sc-iBkjds gwHKAy)
+[2026-03-31 09:32:40] INFO | Visible Button: 'Delete' (Class: sc-gKXOVf jMBqqc)
+[2026-03-31 09:32:40] INFO | Visible Button: '' (Class: sc-lbxAil hhxath)
+[2026-03-31 09:32:40] INFO | Visible Button: 'Back' (Class: sc-gKXOVf eSPMqR)
+[2026-03-31 09:32:40] INFO | Visible Button: 'Next' (Class: sc-gKXOVf dYVgqp)
+[2026-03-31 09:32:40] INFO | Visible Button: 'Delete' (Class: sc-gKXOVf jMBqqc)
+[2026-03-31 09:32:40] INFO | Visible Button: 'Delete' (Class: sc-gKXOVf jMBqqc)
+[2026-03-31 09:32:40] INFO | Visible Button: 'Delete' (Class: sc-gKXOVf jMBqqc)
+[2026-03-31 09:32:40] INFO | Visible Button: 'Delete' (Class: sc-gKXOVf jMBqqc)
+[2026-03-31 09:32:40] CRITICAL | Fatal run error: Failed to find 'Next' button to confirm batch. See logs/confirm_page_source.html
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\uploader.py", line 78, in confirm_batch
+    next_btn = wait_clickable(driver, By.XPATH, "//button[contains(text(), 'Next') or contains(text(), 'next')]")
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\utils.py", line 76, in wait_clickable
+    return WebDriverWait(driver, timeout).until(EC.element_to_be_clickable((by, locator)))
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xe7cdf3+10b03]
+	undetected_chromedriver!GetHandleVerifier [0xe7cf24+10c34]
+	undetected_chromedriver!(No symbol) [0xc62120]
+	undetected_chromedriver!(No symbol) [0xcaabca]
+	undetected_chromedriver!(No symbol) [0xcaae6b]
+	undetected_chromedriver!(No symbol) [0xced0b2]
+	undetected_chromedriver!(No symbol) [0xccdb54]
+	undetected_chromedriver!(No symbol) [0xcea9a5]
+	undetected_chromedriver!(No symbol) [0xccd8a6]
+	undetected_chromedriver!(No symbol) [0xca0229]
+	undetected_chromedriver!(No symbol) [0xca0fe4]
+	undetected_chromedriver!GetHandleVerifier [0x10e48b9+2785c9]
+	undetected_chromedriver!GetHandleVerifier [0x10dfeb5+273bc5]
+	undetected_chromedriver!GetHandleVerifier [0x10fe06b+291d7b]
+	undetected_chromedriver!GetHandleVerifier [0xe95cc8+299d8]
+	undetected_chromedriver!GetHandleVerifier [0xe9d9fd+3170d]
+	undetected_chromedriver!GetHandleVerifier [0xe858c8+195d8]
+	undetected_chromedriver!GetHandleVerifier [0xe85a92+197a2]
+	undetected_chromedriver!GetHandleVerifier [0xe6ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x759d5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7722d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7722d7a1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\main.py", line 121, in run
+    confirm_batch(driver)
+    ~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\utils.py", line 97, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\uploader.py", line 88, in confirm_batch
+    raise Exception(f"Failed to find 'Next' button to confirm batch. See logs/confirm_page_source.html")
+Exception: Failed to find 'Next' button to confirm batch. See logs/confirm_page_source.html
+[2026-03-31 09:32:41] INFO | WebDriver closed.

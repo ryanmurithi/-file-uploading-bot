@@ -1,0 +1,71 @@
+[2026-03-31 08:52:20] INFO | Found 5 DOCX/PDF files in docs
+[2026-03-31 08:52:20] INFO | Extracting titles for 5 files...
+[2026-03-31 08:52:20] WARNING | Title truncated from 149 to 90 chars for BIZ 204.docx
+[2026-03-31 08:52:20] INFO | Extracted title (Success match) ["BIZ 204.docx"]: BIZ-204 Business Organizations & Corporate Finance Master Study Guide (2025/2026 Edition).
+[2026-03-31 08:52:20] WARNING | Title truncated from 163 to 90 chars for BIZ.docx
+[2026-03-31 08:52:20] INFO | Extracted title (Success match) ["BIZ.docx"]: BIZ-START2025 Entrepreneurship & E-Commerce Fundamentals – Business Life Cycles, Compensat
+[2026-03-31 08:52:20] WARNING | Title truncated from 98 to 90 chars for BKAT Study Questions.docx
+[2026-03-31 08:52:20] INFO | Extracted title (Success match) ["BKAT Study Questions.docx"]: BKAT Study Questions & Answers 2026: Cardiology, Exams of Nursing Guaranteed A+ Success Gu
+[2026-03-31 08:52:20] INFO | Extracted title (Success match) ["BLS Exam Questions and Answers 2026.docx"]: BLS Exam Questions and Answers 2026, Exams of Nursing Assured A+ Success Guaranteed
+[2026-03-31 08:52:20] WARNING | Title truncated from 107 to 90 chars for Board of Certification for Emergency Nursing 2026.docx
+[2026-03-31 08:52:20] INFO | Extracted title (Success match) ["Board of Certification for Emergency Nursing 2026.docx"]: Board of Certification for Emergency Nursing 2026 (BCEN), Exams of Nursing Guaranteed A+ S
+[2026-03-31 08:52:20] INFO | Deleted cached undetected_chromedriver at C:\Users\user\AppData\Roaming\undetected_chromedriver\undetected_chromedriver.exe
+[2026-03-31 08:52:33] INFO | Chrome WebDriver started. Waiting 5s for full initialization...
+[2026-03-31 08:52:38] INFO | Checking login status on current page...
+[2026-03-31 08:52:38] INFO | is_logged_in() returned: False
+[2026-03-31 08:52:38] INFO | Starting login flow...
+[2026-03-31 08:52:39] INFO | Waiting 5 seconds for login page to fully render...
+[2026-03-31 08:52:44] INFO | Taking screenshot of login page...
+[2026-03-31 08:52:44] INFO | Screenshot saved: logs/login_page_loaded_20260331_085244.png
+[2026-03-31 08:52:59] ERROR | Element not found within 15 seconds: input[name="email"]
+[2026-03-31 08:52:59] INFO | Screenshot saved: logs/login_missing_element_20260331_085259.png
+[2026-03-31 08:52:59] INFO | Page source saved to logs\login_page_source.html
+[2026-03-31 08:52:59] ERROR | Login issue: Failed to find login element 'input[name="email"]'. See logs\login_page_source.html for details.
+[2026-03-31 08:52:59] CRITICAL | Fatal run error: Failed to find login element 'input[name="email"]'. See logs\login_page_source.html for details.
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\auth.py", line 62, in login
+    email_input = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, 'input[name="email"]')))
+  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xd9cdf3+10b03]
+	undetected_chromedriver!GetHandleVerifier [0xd9cf24+10c34]
+	undetected_chromedriver!(No symbol) [0xb82120]
+	undetected_chromedriver!(No symbol) [0xbcabca]
+	undetected_chromedriver!(No symbol) [0xbcae6b]
+	undetected_chromedriver!(No symbol) [0xc0d0b2]
+	undetected_chromedriver!(No symbol) [0xbedb54]
+	undetected_chromedriver!(No symbol) [0xc0a9a5]
+	undetected_chromedriver!(No symbol) [0xbed8a6]
+	undetected_chromedriver!(No symbol) [0xbc0229]
+	undetected_chromedriver!(No symbol) [0xbc0fe4]
+	undetected_chromedriver!GetHandleVerifier [0x10048b9+2785c9]
+	undetected_chromedriver!GetHandleVerifier [0xfffeb5+273bc5]
+	undetected_chromedriver!GetHandleVerifier [0x101e06b+291d7b]
+	undetected_chromedriver!GetHandleVerifier [0xdb5cc8+299d8]
+	undetected_chromedriver!GetHandleVerifier [0xdbd9fd+3170d]
+	undetected_chromedriver!GetHandleVerifier [0xda58c8+195d8]
+	undetected_chromedriver!GetHandleVerifier [0xda5a92+197a2]
+	undetected_chromedriver!GetHandleVerifier [0xd8ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x759d5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7722d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7722d7a1+231]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\main.py", line 105, in run
+    ensure_logged_in(driver)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\auth.py", line 115, in ensure_logged_in
+    login(driver)
+    ~~~~~^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\auth.py", line 68, in login
+    _handle_missing_element(driver, 'input[name="email"]')
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\New folder\40 cats\BOT\auth.py", line 38, in _handle_missing_element
+    raise Exception(f"Failed to find login element '{selector}'. See {source_path} for details.")
+Exception: Failed to find login element 'input[name="email"]'. See logs\login_page_source.html for details.
+[2026-03-31 08:53:00] INFO | WebDriver closed.
